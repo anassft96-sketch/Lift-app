@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "LIFT",
+    "slug": "lift-app",
+    "version": "1.0.0",
+    "scheme": "liftapp",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0d0d0d"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.lift.app"
+    },
+    "android": {
+      "package": "com.lift.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0d0d0d"
+      }
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
